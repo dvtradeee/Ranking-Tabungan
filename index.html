@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking Tabungan | Kamu di Level Mana?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600&amp;display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .level-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .level-card:hover { transform: translateY(-6px); }
+        .mascot { transition: transform 0.3s ease; }
+        .level-row:hover .mascot { transform: scale(1.1) rotate(5deg); }
+        .progress-bar { transition: width 1s ease-out; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <!-- Hero -->
+    <div class="bg-gradient-to-br from-zinc-900 via-zinc-950 to-black border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+            <div class="inline-flex items-center gap-2 bg-yellow-500/10 text-yellow-400 px-6 py-2 rounded-3xl text-sm font-semibold mb-6">
+                <i class="fas fa-tachometer-alt"></i>
+                <span>DVTRADE</span>
+            </div>
+            <h1 class="text-6xl md:text-7xl font-bold tracking-tighter mb-4">KAMU DI LEVEL<br> YANG MANA?</h1>
+            <p class="text-3xl text-yellow-400 font-semibold">Ranking Tabungan</p>
+            <p class="mt-6 text-xl text-zinc-400 max-w-md mx-auto">Dari bertahan hidup sampai uang bekerja untukmu. Cek posisimu sekarang!</p>
+            
+            <div class="mt-10">
+                <a href="#check-level" class="inline-flex items-center gap-3 bg-yellow-400 hover:bg-yellow-300 transition px-10 py-5 rounded-3xl text-black font-bold text-lg">
+                    <span>CEK LEVELMU</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 py-12">
+        <!-- Levels -->
+        <div class="mb-16">
+            <h2 class="text-4xl font-bold mb-10 text-center">7 Level Tabungan Investor</h2>
+            
+            <div class="space-y-4">
+                <!-- Level 1 Survival -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-red-500/30 hover:border-red-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-red-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-red-500 text-white text-xs font-bold rounded-2xl">SURVIVAL</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">&lt; Rp1 Juta</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Bertahan hidup. Fokus pada kebutuhan dasar.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-red-400 text-sm font-medium">Mulai dari sini</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 2 Bertahan -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-orange-500/30 hover:border-orange-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-orange-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-orange-500 text-white text-xs font-bold rounded-2xl">BERTAHAN</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">Rp5 - 20 Juta</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Mulai ada cadangan. Bisa cover 3-6 bulan pengeluaran.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-orange-400 text-sm font-medium">Langkah awal</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 3 Aman -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-emerald-500/30 hover:border-emerald-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-emerald-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-emerald-500 text-white text-xs font-bold rounded-2xl">AMAN</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">Rp20 - 100 Juta</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Siap berinvestasi. Emergency fund sudah solid.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-emerald-400 text-sm font-medium">Siap investasi</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 4 Wealth -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-blue-500/30 hover:border-blue-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-blue-500 text-white text-xs font-bold rounded-2xl">WEALTH</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">Rp100 - 500 Juta</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Aset mulai bertumbuh. Portofolio investasi aktif.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-blue-400 text-sm font-medium">Aset bertumbuh</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 5 High Wealth -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-purple-500/30 hover:border-purple-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-purple-500 text-white text-xs font-bold rounded-2xl">HIGH WEALTH</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">Rp500 Juta - 1 M</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Keuangan makin kuat. Diversifikasi portofolio.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-purple-400 text-sm font-medium">Makin kuat</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 6 Rich -->
+                <div class="level-row group flex items-center gap-6 bg-zinc-900 border border-pink-500/30 hover:border-pink-500 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-pink-500/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-pink-500 text-white text-xs font-bold rounded-2xl">RICH</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">Rp1 - 10 Miliar</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Passive income mulai terasa. Bisa hidup dari return investasi.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-pink-400 text-sm font-medium">Passive income</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 7 Financial Freedom -->
+                <div class="level-row group flex items-center gap-6 bg-gradient-to-r from-yellow-500/10 to-amber-500/10 border border-yellow-400 rounded-3xl p-6 level-card">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 bg-yellow-400/10 rounded-2xl flex items-center justify-center text-5xl">🐻</div>
+                    </div>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-y-2 items-center">
+                        <div class="md:col-span-3">
+                            <div class="flex items-center gap-3">
+                                <span class="px-4 py-1 bg-yellow-400 text-black text-xs font-black rounded-2xl">FINANCIAL FREEDOM</span>
+                            </div>
+                            <div class="font-bold text-2xl mt-1">&gt; Rp10 Miliar</div>
+                        </div>
+                        <div class="md:col-span-6 text-zinc-300">
+                            Uang bekerja untukmu. Bebas pilih hidup sesuai passion.
+                        </div>
+                        <div class="md:col-span-3 text-right">
+                            <div class="text-yellow-400 text-sm font-bold">ULTIMATE GOAL 🔥</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Check Your Level -->
+        <div id="check-level" class="bg-zinc-900 border border-zinc-800 rounded-3xl p-10 mb-16">
+            <h2 class="text-3xl font-bold mb-2 text-center">Cek Levelmu Sekarang</h2>
+            <p class="text-center text-zinc-400 mb-8">Masukkan total tabungan/investasimu (dalam Rupiah)</p>
+            
+            <div class="max-w-md mx-auto">
+                <div class="flex gap-3">
+                    <input id="savings-input" type="number" placeholder="Contoh: 75000000" 
+                           class="flex-1 bg-zinc-950 border border-zinc-700 rounded-3xl px-6 py-4 text-xl focus:outline-none focus:border-yellow-400">
+                    <button onclick="checkLevel()" 
+                            class="bg-yellow-400 hover:bg-yellow-300 transition px-8 rounded-3xl font-bold text-black">
+                        CEK
+                    </button>
+                </div>
+                <div id="result-box" class="mt-6 hidden bg-zinc-950 border border-zinc-700 rounded-3xl p-6 text-center">
+                    <!-- Result populated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Insight & Tips -->
+        <div class="grid md:grid-cols-2 gap-8 mb-16">
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <h3 class="font-bold text-2xl mb-6 flex items-center gap-3">
+                    <i class="fas fa-chart-line text-emerald-400"></i> 
+                    Insight untuk Investor
+                </h3>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex gap-3"><span class="text-emerald-400 font-bold">•</span> Level Survival &amp; Bertahan: Prioritaskan emergency fund dulu sebelum investasi agresif.</li>
+                    <li class="flex gap-3"><span class="text-emerald-400 font-bold">•</span> Level Aman ke atas: Mulai diversifikasi ke saham, reksa dana, atau IPO.</li>
+                    <li class="flex gap-3"><span class="text-emerald-400 font-bold">•</span> High Wealth &amp; Rich: Fokus pada passive income &amp; asset allocation yang lebih canggih.</li>
+                    <li class="flex gap-3"><span class="text-emerald-400 font-bold">•</span> Financial Freedom: Bukan akhir, tapi awal kebebasan finansial sejati.</li>
+                </ul>
+            </div>
+            
+            <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <h3 class="font-bold text-2xl mb-6 flex items-center gap-3">
+                    <i class="fas fa-rocket text-yellow-400"></i> 
+                    Cara Naik Level
+                </h3>
+                <div class="space-y-4 text-sm">
+                    <div class="flex gap-4">
+                        <div class="font-mono text-yellow-400 w-6">01</div>
+                        <div>Buat budget &amp; track pengeluaran setiap bulan</div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="font-mono text-yellow-400 w-6">02</div>
+                        <div>Otomatisasi saving (auto debit ke rekening terpisah)</div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="font-mono text-yellow-400 w-6">03</div>
+                        <div>Mulai investasi rutin (dollar cost averaging)</div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="font-mono text-yellow-400 w-6">04</div>
+                        <div>Tingkatkan income (side hustle, skill up, career growth)</div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="font-mono text-yellow-400 w-6">05</div>
+                        <div>Review &amp; rebalance portofolio secara berkala</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center py-8 bg-zinc-900 rounded-3xl border border-zinc-800">
+            <h3 class="text-3xl font-bold mb-4">Kamu di level berapa sekarang?</h3>
+            <p class="text-zinc-400 max-w-sm mx-auto mb-8">Bagikan levelmu di komentar dan ceritakan perjalananmu naik level!</p>
+            
+            <div class="flex flex-wrap justify-center gap-3 text-sm">
+                <div class="px-5 py-2 bg-zinc-800 rounded-3xl">Survival → Bertahan</div>
+                <div class="px-5 py-2 bg-zinc-800 rounded-3xl">Aman → Wealth</div>
+                <div class="px-5 py-2 bg-yellow-400 text-black font-bold rounded-3xl">Financial Freedom</div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-8 text-xs text-zinc-500 border-t border-zinc-800">
+        Bukan nasihat keuangan • DYOR &amp; NFA<br>
+        X: @dvtrade_
+    </footer>
+
+    <script>
+        function initializeTailwind() {
+            // Tailwind already initialized via CDN
+        }
+        
+        function checkLevel() {
+            const input = document.getElementById('savings-input').value;
+            const resultBox = document.getElementById('result-box');
+            
+            if (!input || input <= 0) {
+                resultBox.innerHTML = `<div class="text-red-400">Masukkan angka yang valid ya bro!</div>`;
+                resultBox.classList.remove('hidden');
+                return;
+            }
+            
+            const amount = parseInt(input);
+            let level = '';
+            let color = '';
+            let advice = '';
+            
+            if (amount < 1000000) {
+                level = 'SURVIVAL';
+                color = 'text-red-400';
+                advice = 'Fokus bangun emergency fund dulu. Mulai hemat &amp; cari tambahan income.';
+            } else if (amount < 20000000) {
+                level = 'BERTAHAN';
+                color = 'text-orange-400';
+                advice = 'Bagus! Mulai sisihkan untuk investasi kecil-kecilan.';
+            } else if (amount < 100000000) {
+                level = 'AMAN';
+                color = 'text-emerald-400';
+                advice = 'Siap investasi! Mulai dollar cost averaging ke reksa dana atau saham.';
+            } else if (amount < 500000000) {
+                level = 'WEALTH';
+                color = 'text-blue-400';
+                advice = 'Portofolio mulai tumbuh. Diversifikasi ke beberapa instrumen.';
+            } else if (amount < 1000000000) {
+                level = 'HIGH WEALTH';
+                color = 'text-purple-400';
+                advice = 'Keuangan kuat. Pertimbangkan aset produktif &amp; tax planning.';
+            } else if (amount < 10000000000) {
+                level = 'RICH';
+                color = 'text-pink-400';
+                advice = 'Passive income mulai terasa. Review strategi secara berkala.';
+            } else {
+                level = 'FINANCIAL FREEDOM';
+                color = 'text-yellow-400';
+                advice = 'Selamat! Uang bekerja untukmu. Nikmati kebebasan finansial.';
+            }
+            
+            resultBox.innerHTML = `
+                <div class="text-2xl font-bold ${color} mb-2">${level}</div>
+                <div class="text-sm text-zinc-400">Rp ${amount.toLocaleString('id-ID')}</div>
+                <div class="mt-4 text-sm">${advice}</div>
+            `;
+            resultBox.classList.remove('hidden');
+        }
+        
+        // Keyboard support
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeTailwind();
+            
+            const input = document.getElementById('savings-input');
+            if (input) {
+                input.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        checkLevel();
+                    }
+                });
+            }
+            
+            console.log('%c[DVTRADE] Tabungan Level Dashboard loaded!', 'color:#eab308');
+        });
+    </script>
+</body>
+</html>
